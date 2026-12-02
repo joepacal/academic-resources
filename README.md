@@ -79,6 +79,7 @@ Read, highlight, and take notes on PDFs.
 - **[Skim](https://skim-app.sourceforge.io/)** — Free PDF reader for Mac with robust annotation.
 - **[PDF Expert](https://pdfexpert.com/)** — Clean PDF editing and annotation. Mac/iOS.
 - **[Notability](https://notability.com/)** — Handwritten notes on PDFs. iPad-focused.
+- **[PaperFlow](https://paperflow.one/)** — Translated reading views and reusable Markdown notes for text-based research PDFs; source verification required.
 
 ---
 
