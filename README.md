@@ -92,6 +92,7 @@ Draft, structure, and polish your literature review.
 - **[Obsidian](https://obsidian.md/)** — Local-first markdown notes with bidirectional linking.
 - **[Roam Research](https://roamresearch.com/)** — Networked thought. Daily notes and block references.
 - **[Jenni.ai](https://jenni.ai/)** — AI writing assistant for academic writing.
+- **[Bibby](https://trybibby.com/)** — AI research assistant: citation search, source-checked citations, and a LaTeX editor with AI drafting. Free tier available.
 - **[Writefull](https://www.writefull.com/)** — Language feedback trained on academic texts.
 - **[Grammarly](https://www.grammarly.com/)** — General writing assistance. Academic tone settings.
 
