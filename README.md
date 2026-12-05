@@ -133,6 +133,7 @@ Capture papers and citations while you browse.
 - **[Mendeley Web Importer](https://www.mendeley.com/reference-management/web-importer)** — Import references from any webpage.
 - **[Paperpile Extension](https://paperpile.com/chrome/)** — Chrome extension for quick saves.
 - **[Unpaywall](https://unpaywall.org/)** — Find free legal versions of paywalled papers.
+- **[TwinRead](https://twinread.cloud/en/pubmed-reading?utm_source=academic_resources&utm_medium=referral&utm_campaign=pubmed_reading)** — Chrome extension for reading PubMed and PMC articles, locating open full text, exporting selected PubMed results as RIS or CSV, and viewing translations alongside the original text. Free basic translation on compatible Chrome; optional AI features use paid credits.
 - **[Google Scholar Button](https://chrome.google.com/webstore/detail/google-scholar-button/)** — Quick access to Scholar search.
 - **[Scholarcy](https://www.scholarcy.com/)** — AI summaries of papers in your browser.
 
