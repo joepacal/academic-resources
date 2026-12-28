@@ -94,6 +94,7 @@ Draft, structure, and polish your literature review.
 - **[Jenni.ai](https://jenni.ai/)** — AI writing assistant for academic writing.
 - **[Writefull](https://www.writefull.com/)** — Language feedback trained on academic texts.
 - **[Grammarly](https://www.grammarly.com/)** — General writing assistance. Academic tone settings.
+- **[veripaper](https://github.com/szzxli/veripaper)** — Open-source citation-existence checker: verifies each reference in a draft resolves in CrossRef/arXiv and flags fabricated or retracted citations. Free, MIT, runs in the browser.
 
 ---
 
