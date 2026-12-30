@@ -30,6 +30,7 @@ Organize citations, generate bibliographies, and sync across devices.
 | [Paperpile](https://paperpile.com/) | $36/yr | Web/iOS/Android | Google Docs integration, clean UI |
 | [RefWorks](https://www.refworks.com/) | Institutional | Web | University libraries, collaboration |
 | [Citavi](https://www.citavi.com/) | Free-$119 | Win/Web | Knowledge organization, task planning |
+| [ConvertGB](https://www.convertgb.shop/en) | Free | Web | In-browser citation converter: BibTeX/APA/DOI/arXiv to APA, MLA, Chicago, Harvard, IEEE, GB/T 7714 |
 
 ---
 
