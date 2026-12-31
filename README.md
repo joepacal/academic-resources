@@ -122,6 +122,7 @@ Purpose-built for systematic reviews and meta-analyses.
 - **[RevMan](https://training.cochrane.org/online-learning/core-software/revman)** — Cochrane's review manager. Meta-analysis tools.
 - **[JBI SUMARI](https://sumari.jbi.global/)** — Joanna Briggs Institute review software.
 - **[PRISMA](http://www.prisma-statement.org/)** — Not a tool, but the reporting guideline standard.
+- **[Protomatter](https://atavacron.com/protomatter/references/)**: Checks pasted DOIs and PMIDs against Crossref and Europe PMC for official retractions, expressions of concern and corrections.
 
 ---
 
